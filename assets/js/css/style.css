@@ -1,0 +1,48 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f5f7fa;
+color: #333;
+}
+
+h1 {
+margin-bottom: 16px;
+font-size: 24px;
+color: #222;
+}
+
+.user-card {
+display: flex;
+align-items: flex-start;
+background: #fff;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+padding: 16px;
+max-width: 500px;
+}
+
+.user-photo {
+width: 100px;
+height: 100px;
+border-radius: 50%;
+object-fit: cover;
+margin-right: 16px;
+}
+
+.user-info {
+flex: 1;
+}
+
+.user-name {
+font-size: 20px;
+margin-bottom: 8px;
+font-weight: 600;
+}
+
+.user-detail {
+margin-bottom: 6px;
+font-size: 15px;
+}
+
+.user-detail strong {
+color: #444;
+}
